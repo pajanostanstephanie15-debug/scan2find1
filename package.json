@@ -1,0 +1,23 @@
+{
+  "name": "scan2find",
+  "version": "1.2.0",
+  "description": "Smart QR-Based Room & Resource Booking & Verification System (SIA 101 Mini-Capstone)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "init-db": "node database/init-db.js",
+    "init-db:mysql": "DB_CLIENT=mysql node database/init-db.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "qrcode": "^1.5.4",
+    "sqlite3": "^5.1.7",
+    "mysql2": "^3.11.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
